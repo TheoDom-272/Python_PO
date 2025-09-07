@@ -1,0 +1,5 @@
+# streamlit_config/config.toml
+[server]
+headless = true
+port = 8501  # Vous pouvez modifier le port ici si vous le souhaitez
+enableCORS = false

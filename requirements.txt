@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+statsmodels 
+openpyxl
+os
+subprocess
+inspect
+PIL
+datetime 
+statsmodels.api
+typing
+functools
